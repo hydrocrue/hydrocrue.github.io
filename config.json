@@ -1,0 +1,27 @@
+{
+  "download": "https://drive.google.com/file/d/1LGj0LPjjG1XiCQm31_07GFx1RBb2lvR0/view?usp=drivesdk",
+  "whatsapp": "212725689061",
+  "version": "",
+  "updated": "",
+  "channel": "https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg",
+  "videos": [
+    {
+      "title": "Délimitation automatique d'un bassin versant + calcul du débit de crue – Tutoriel complet",
+      "youtube": "https://www.youtube.com/watch?v=45vBK038zoA",
+      "duration": "11:31",
+      "file": ""
+    },
+    {
+      "title": "Comment calculer le débit de pointe d'un bassin versant en 1 minute ?",
+      "youtube": "https://www.youtube.com/watch?v=zeR64pehiP4",
+      "duration": "1:11",
+      "file": ""
+    },
+    {
+      "title": "Étude hydrologique complète en 48 secondes : du bassin versant au rapport Word",
+      "youtube": "https://www.youtube.com/watch?v=0R2ttsHeXlk",
+      "duration": "0:48",
+      "file": ""
+    }
+  ]
+}
