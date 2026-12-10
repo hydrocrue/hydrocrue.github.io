@@ -199,6 +199,17 @@ p{margin:0}
 .trial .btn-s{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
 .trial .btn-s:hover{border-color:#fff}
 .trial .note{color:#cfe2c9}
+.news-grp{margin-top:14px}
+.news-grp .lnk{display:inline-flex;align-items:center;gap:8px;font-size:17px}
+.grp{display:flex;align-items:center;gap:14px;margin-top:22px;max-width:470px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
+.grp:hover{background:rgba(255,255,255,.13);border-color:#fff}
+.grp:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.grp .gi{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#25d366;color:#fff}
+.grp .gi .ico{width:25px;height:25px;stroke-width:2}
+.grp b{display:block;font-size:17px;line-height:1.25}
+.grp small{display:block;margin-top:3px;font-size:15px;color:#cfe2c9}
+.grp .ar{margin-left:auto}
+.grp[hidden],.news-grp[hidden],.foot li[hidden]{display:none}
 .ver{margin-top:14px;font-size:15px;color:#cfe2c9}
 .t-steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .t-steps li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;align-items:start;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.07)}
@@ -330,6 +341,7 @@ p{margin:0}
    <p class="kicker">Nouveau · version 1.0.1</p>
    <h2>Le MNT, les pluies et les traversées d'oueds, trouvés pour vous</h2>
    <p class="news-lead">Plus besoin de préparer un MNT ni de chercher les pluies&nbsp;: HydroCrue les télécharge à partir des coordonnées, puis calcule tout le reste.</p>
+   <p class="news-grp" data-grp-box><a class="lnk" data-grp href="https://chat.whatsapp.com/EVWUZL3FHogGJzyTs5HWdI" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3"/><circle cx="17.2" cy="9.2" r="2.5"/><path d="M16.6 14.1c2.5.2 4 1.9 4.5 4.8"/></svg>Suivez les nouveautés dans le groupe WhatsApp HydroCrue</a></p>
   </div>
   <div class="feat">
    <figure class="shot"><div class="shot-in"><img src="shots/bassin-ourika.webp" width="788" height="446" loading="lazy" decoding="async" alt="Capture de HydroCrue : bassin de l'oued Ourika délimité en orange sur l'image satellite, réseau hydrographique en bleu, et chiffres clés : 503,90 km², 121,38 km, 52,43 km, altitudes 984 à 4001 m, Ig 42,06 m/km, MNT Copernicus 31 m"></div>
@@ -467,6 +479,7 @@ p{margin:0}
     <a class="btn btn-s" data-wa href="https://wa.me/212725689061?text=Bonjour%2C%20je%20souhaite%20recevoir%20les%20tarifs%20et%20l&#x27;activation%20de%20HydroCrue." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H10l-6 4z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6"/></svg>Écrire sur WhatsApp</a>
    </div>
    <p class="note">WhatsApp : <span data-wa-num>+212 725 689 061</span></p>
+   <a class="grp" data-grp-box data-grp href="https://chat.whatsapp.com/EVWUZL3FHogGJzyTs5HWdI" target="_blank" rel="noopener"><span class="gi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3"/><circle cx="17.2" cy="9.2" r="2.5"/><path d="M16.6 14.1c2.5.2 4 1.9 4.5 4.8"/></svg></span><span class="gt"><b>Rejoindre le groupe WhatsApp HydroCrue</b><small>Nouveautés, mises à jour et astuces</small></span><svg class="ico ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
    <p class="ver" data-ver hidden></p>
   </div>
   <ol class="t-steps">
@@ -482,14 +495,14 @@ p{margin:0}
 <footer class="foot">
  <div class="wrap f-grid">
   <div><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 2.5C22.6 8.4 27.5 14.2 27.5 20.2 27.5 26.6 22.4 31 16 31S4.5 26.6 4.5 20.2C4.5 14.2 9.4 8.4 16 2.5Z" fill="#1f6a3c"/><path d="M16 28V21.6M16 21.6C16 18 14.8 15.6 16.4 12.2 17.3 10.3 17 8.8 16 7.2M16.2 17.6C18.6 16.6 20.4 14.9 21.6 12.4M15.9 21.6C13.6 20.5 11.8 18.8 10.6 16.4" fill="none" stroke="#c4ebd3" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="28" r="2.3" fill="#e2a63b"/></svg><span>HydroCrue</span></a><p>Logiciel de calcul hydrologique et des débits de crue, pour les études au Maroc, en Afrique et à l'international.</p></div>
-  <div><h3>Contact</h3><ul><li><a data-wa href="https://wa.me/212725689061?text=Bonjour%2C%20je%20souhaite%20recevoir%20les%20tarifs%20et%20l&#x27;activation%20de%20HydroCrue." target="_blank" rel="noopener">WhatsApp : <span data-wa-num>+212 725 689 061</span></a></li><li><a data-yt href="https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg" target="_blank" rel="noopener">Chaîne YouTube HydroCrue</a></li><li><a data-dl href="https://drive.google.com/file/d/1LGj0LPjjG1XiCQm31_07GFx1RBb2lvR0/view?usp=drivesdk" target="_blank" rel="noopener">Télécharger l'essai gratuit</a></li></ul></div>
+  <div><h3>Contact</h3><ul><li><a data-wa href="https://wa.me/212725689061?text=Bonjour%2C%20je%20souhaite%20recevoir%20les%20tarifs%20et%20l&#x27;activation%20de%20HydroCrue." target="_blank" rel="noopener">WhatsApp : <span data-wa-num>+212 725 689 061</span></a></li><li data-grp-box><a data-grp href="https://chat.whatsapp.com/EVWUZL3FHogGJzyTs5HWdI" target="_blank" rel="noopener">Groupe WhatsApp HydroCrue</a></li><li><a data-yt href="https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg" target="_blank" rel="noopener">Chaîne YouTube HydroCrue</a></li><li><a data-dl href="https://drive.google.com/file/d/1LGj0LPjjG1XiCQm31_07GFx1RBb2lvR0/view?usp=drivesdk" target="_blank" rel="noopener">Télécharger l'essai gratuit</a></li></ul></div>
   <p class="copy">© 2026 HydroCrue</p>
  </div>
 </footer>
 
 <a class="fab" data-wa href="https://wa.me/212725689061?text=Bonjour%2C%20je%20souhaite%20recevoir%20les%20tarifs%20et%20l&#x27;activation%20de%20HydroCrue." target="_blank" rel="noopener" aria-label="Écrire à HydroCrue sur WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H10l-6 4z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6"/></svg>WhatsApp</a>
 <script>{
-const DEF = {"download": "https://drive.google.com/file/d/1LGj0LPjjG1XiCQm31_07GFx1RBb2lvR0/view?usp=drivesdk", "whatsapp": "212725689061", "version": "1.0.1", "updated": "2026-12-03", "channel": "https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg", "videos": [{"title": "Délimitation bassin versant : ArcGIS (8 étapes) vs HydroCrue (1 clic)", "youtube": "https://www.youtube.com/watch?v=KqYZQsv0KnA", "duration": "16:30", "thumb": "shots/arcgis-vs-hydrocrue.webp", "file": ""}, {"title": "Délimitation automatique d'un bassin versant + calcul du débit de crue – Tutoriel complet", "youtube": "https://www.youtube.com/watch?v=45vBK038zoA", "duration": "11:31", "thumb": "", "file": ""}, {"title": "Comment calculer le débit de pointe d'un bassin versant en 1 minute ?", "youtube": "https://www.youtube.com/watch?v=zeR64pehiP4", "duration": "1:11", "thumb": "", "file": ""}, {"title": "Étude hydrologique complète en 48 secondes : du bassin versant au rapport Word", "youtube": "https://www.youtube.com/watch?v=0R2ttsHeXlk", "duration": "0:48", "thumb": "", "file": ""}]};
+const DEF = {"download": "https://drive.google.com/file/d/1LGj0LPjjG1XiCQm31_07GFx1RBb2lvR0/view?usp=drivesdk", "whatsapp": "212725689061", "group": "https://chat.whatsapp.com/EVWUZL3FHogGJzyTs5HWdI", "version": "1.0.1", "updated": "2026-12-03", "channel": "https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg", "videos": [{"title": "Délimitation bassin versant : ArcGIS (8 étapes) vs HydroCrue (1 clic)", "youtube": "https://www.youtube.com/watch?v=KqYZQsv0KnA", "duration": "16:30", "thumb": "shots/arcgis-vs-hydrocrue.webp", "file": ""}, {"title": "Délimitation automatique d'un bassin versant + calcul du débit de crue – Tutoriel complet", "youtube": "https://www.youtube.com/watch?v=45vBK038zoA", "duration": "11:31", "thumb": "", "file": ""}, {"title": "Comment calculer le débit de pointe d'un bassin versant en 1 minute ?", "youtube": "https://www.youtube.com/watch?v=zeR64pehiP4", "duration": "1:11", "thumb": "", "file": ""}, {"title": "Étude hydrologique complète en 48 secondes : du bassin versant au rapport Word", "youtube": "https://www.youtube.com/watch?v=0R2ttsHeXlk", "duration": "0:48", "thumb": "", "file": ""}]};
 let cfg = DEF;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -498,6 +511,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ESC[c]);
 const isUrl = u => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
 const isThumb = u => typeof u === 'string' && !/[\\()]/.test(u) && (/^shots\/[A-Za-z0-9_.-]+\.(webp|jpe?g|png)$/.test(u) || isUrl(u));
 const isFile = u => typeof u === 'string' && (/^videos\/[A-Za-z0-9_.-]+\.(mp4|webm)$/.test(u) || isUrl(u));
+const isGroup = u => isUrl(u) && /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+(\?[^\s"'<>]*)?$/.test(u);
 const digits = () => String(cfg.whatsapp || '').replace(/\D/g, '') || DEF.whatsapp;
 const waHref = () => 'https://wa.me/' + digits() + '?text=' + encodeURIComponent("Bonjour, je souhaite recevoir les tarifs et l'activation de HydroCrue.");
 const waText = () => { const n = digits(); return '+' + n.slice(0, 3) + ' ' + n.slice(3).replace(/(\d{3})(?=\d)/g, '$1 '); };
@@ -510,6 +524,9 @@ function apply() {
   $$('[data-wa]').forEach(a => { a.href = waHref(); });
   $$('[data-wa-num]').forEach(s => { s.textContent = waText(); });
   $$('[data-yt]').forEach(a => { a.href = isUrl(cfg.channel) ? cfg.channel : DEF.channel; });
+  const grp = isGroup(cfg.group) ? cfg.group : '';
+  $$('[data-grp]').forEach(a => { if (grp) a.href = grp; });
+  $$('[data-grp-box]').forEach(x => { x.hidden = !grp; });
   const parts = [];
   if (cfg.version) parts.push('Version ' + String(cfg.version).slice(0, 40));
   if (cfg.updated && frDate(cfg.updated)) parts.push('mise à jour le ' + frDate(cfg.updated));
