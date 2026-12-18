@@ -7,6 +7,13 @@
   "channel": "https://www.youtube.com/channel/UCg3wFMRTQIJ5ZpDW6EAkJjg",
   "videos": [
     {
+      "title": "Étude hydrologique d'une route : 24 ouvrages en 3 secondes avec HydroCrue",
+      "youtube": "https://www.youtube.com/watch?v=9hkrCBgbI5k",
+      "duration": "14:30",
+      "thumb": "shots/route-hydrocrue.webp",
+      "file": ""
+    },
+    {
       "title": "Délimitation bassin versant : ArcGIS (8 étapes) vs HydroCrue (1 clic)",
       "youtube": "https://www.youtube.com/watch?v=KqYZQsv0KnA",
       "duration": "16:30",
